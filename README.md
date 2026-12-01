@@ -6,7 +6,7 @@
 
 ![Maven Central](https://img.shields.io/maven-central/v/com.materialkolor/material-kolor-core)
 [![Kotlin](https://img.shields.io/badge/kotlin-v2.4.21-blue.svg?logo=kotlin)](http://kotlinlang.org)
-[![MCU](https://img.shields.io/badge/mcu-0f07b68-blue)](https://github.com/material-foundation/material-color-utilities/tree/0f07b68759989d4e065b806229daba6ad000695d)
+[![MCU](https://img.shields.io/badge/mcu-fac5217-blue)](https://github.com/material-foundation/material-color-utilities/tree/fac5217ed82f8e9674d4b23e590afd33862fcd2b)
 [![Build](https://github.com/jordond/materialkolor/actions/workflows/ci.yml/badge.svg)](https://github.com/jordond/materialkolor/actions/workflows/ci.yml)
 [![License](https://img.shields.io/github/license/jordond/MaterialKolor)](https://opensource.org/license/mit/)
 
