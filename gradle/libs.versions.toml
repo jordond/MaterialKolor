@@ -34,7 +34,7 @@ kotlinx-collections = "0.5.2"
 kotlinx-serialization = "1.13.0"
 kotlinxBrowser = "0.6.1"
 kmpalette = "4.0.0"
-kermit = "2.2.0"
+kermit = "2.2.1"
 stateHolder = "3.1.0"
 buildKonfig = "0.24.1"
 
