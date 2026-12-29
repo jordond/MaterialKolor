@@ -55,6 +55,24 @@ class ImageSamplingTest {
     }
 
     @Test
+    fun wideBitmapSamplesColumnsWithoutOverflow() {
+        val image = FakeImageBitmap(width = 100_000, height = 4) { x, _ -> x }
+
+        val sampled = image.samplePixels(sampleArea = 100_000)
+
+        assertEquals(99_998, sampled.pixels.last())
+    }
+
+    @Test
+    fun tallBitmapSamplesRowsWithoutOverflow() {
+        val image = FakeImageBitmap(width = 4, height = 100_000) { _, y -> y }
+
+        val sampled = image.samplePixels(sampleArea = 100_000)
+
+        assertEquals(99_998, sampled.pixels.last())
+    }
+
+    @Test
     fun budgetOfZeroReadsEveryPixel() {
         val image = FakeImageBitmap(width = 300, height = 200) { x, y -> 0xff000000.toInt() or (y * 300 + x) }
 

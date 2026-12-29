@@ -56,13 +56,13 @@ public fun ImageBitmap.samplePixels(sampleArea: Int = DEFAULT_SAMPLE_AREA): Samp
         readPixels(
             buffer = row,
             startX = 0,
-            startY = (y * height) / sampledHeight,
+            startY = (y.toLong() * height / sampledHeight).toInt(),
             width = width,
             height = 1,
         )
 
         for (x in 0 until sampledWidth) {
-            out[y * sampledWidth + x] = row[(x * width) / sampledWidth]
+            out[y * sampledWidth + x] = row[(x.toLong() * width / sampledWidth).toInt()]
         }
     }
 
